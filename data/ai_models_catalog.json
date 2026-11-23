@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T11:30:09+00:00",
+  "generated_at": "2026-11-23T12:55:55+00:00",
   "models": [
     {
       "aliases": [
@@ -535,21 +535,18 @@
         "deepseek: deepseek v3 0324",
         "deepseek:deepseek-chat-v3-0324"
       ],
-      "blended_price_usd_per_1m_tokens": 0.5,
+      "blended_price_usd_per_1m_tokens": 0.44,
       "context_window": 163840,
-      "cost_per_input_token_usd": 2.9e-07,
-      "cost_per_output_token_usd": 1.14e-06,
+      "cost_per_input_token_usd": 2.5e-07,
+      "cost_per_output_token_usd": 1e-06,
       "features": [
         "frequency_penalty",
-        "logprobs",
         "output:text",
-        "seed",
         "structured_output",
         "temperature",
         "text",
         "tool_use",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "intelligence_rank": null,
@@ -1222,10 +1219,10 @@
         "google: gemma 3 27b",
         "google:gemma-3-27b-it"
       ],
-      "blended_price_usd_per_1m_tokens": 0.15,
+      "blended_price_usd_per_1m_tokens": 0.1,
       "context_window": 131072,
       "cost_per_input_token_usd": 8e-08,
-      "cost_per_output_token_usd": 3.5e-07,
+      "cost_per_output_token_usd": 1.6e-07,
       "features": [
         "frequency_penalty",
         "image",
@@ -1282,10 +1279,10 @@
         "google: gemma 3 4b",
         "google:gemma-3-4b-it"
       ],
-      "blended_price_usd_per_1m_tokens": 0.06,
+      "blended_price_usd_per_1m_tokens": 0.04,
       "context_window": 131072,
-      "cost_per_input_token_usd": 5e-08,
-      "cost_per_output_token_usd": 1e-07,
+      "cost_per_input_token_usd": 4e-08,
+      "cost_per_output_token_usd": 5e-08,
       "features": [
         "frequency_penalty",
         "image",
@@ -1775,21 +1772,17 @@
         "minimax: minimax m2.5",
         "minimax:minimax-m2.5"
       ],
-      "blended_price_usd_per_1m_tokens": 0.52,
+      "blended_price_usd_per_1m_tokens": 0.44,
       "context_window": 198000,
-      "cost_per_input_token_usd": 2.95e-07,
-      "cost_per_output_token_usd": 1.2e-06,
+      "cost_per_input_token_usd": 2.7e-07,
+      "cost_per_output_token_usd": 9.5e-07,
       "features": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
-        "min_p",
         "output:text",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
-        "seed",
         "stop",
         "structured_output",
         "temperature",
@@ -1836,17 +1829,16 @@
         "minimax: minimax m2.7",
         "minimax:minimax-m2.7"
       ],
-      "blended_price_usd_per_1m_tokens": 0.37,
+      "blended_price_usd_per_1m_tokens": 0.9,
       "context_window": 196608,
-      "cost_per_input_token_usd": 2.1e-07,
-      "cost_per_output_token_usd": 8.4e-07,
+      "cost_per_input_token_usd": 6e-07,
+      "cost_per_output_token_usd": 1.8e-06,
       "features": [
         "include_reasoning",
         "output:text",
         "reasoning",
         "seed",
         "stop",
-        "structured_output",
         "temperature",
         "text",
         "tool_use",
@@ -1998,10 +1990,10 @@
         "mistralai/mistral-medium-3",
         "mistralai:mistral-medium-3"
       ],
-      "blended_price_usd_per_1m_tokens": 0.8,
+      "blended_price_usd_per_1m_tokens": 0.88,
       "context_window": 131072,
-      "cost_per_input_token_usd": 4e-07,
-      "cost_per_output_token_usd": 2e-06,
+      "cost_per_input_token_usd": 4.4e-07,
+      "cost_per_output_token_usd": 2.2e-06,
       "features": [
         "file",
         "frequency_penalty",
@@ -2033,10 +2025,10 @@
         "mistralai/mistral-medium-3.1",
         "mistralai:mistral-medium-3.1"
       ],
-      "blended_price_usd_per_1m_tokens": 0.8,
+      "blended_price_usd_per_1m_tokens": 0.88,
       "context_window": 131072,
-      "cost_per_input_token_usd": 4e-07,
-      "cost_per_output_token_usd": 2e-06,
+      "cost_per_input_token_usd": 4.4e-07,
+      "cost_per_output_token_usd": 2.2e-06,
       "features": [
         "file",
         "frequency_penalty",
@@ -2145,10 +2137,10 @@
         "mistralai/mistral-small-3.2-24b-instruct",
         "mistralai:mistral-small-3.2-24b-instruct"
       ],
-      "blended_price_usd_per_1m_tokens": 0.15,
+      "blended_price_usd_per_1m_tokens": 0.11,
       "context_window": 256000,
-      "cost_per_input_token_usd": 1e-07,
-      "cost_per_output_token_usd": 3e-07,
+      "cost_per_input_token_usd": 7.5e-08,
+      "cost_per_output_token_usd": 2e-07,
       "features": [
         "frequency_penalty",
         "image",
@@ -2321,9 +2313,7 @@
         "frequency_penalty",
         "image",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
-        "min_p",
         "output:text",
         "presence_penalty",
         "reasoning",
@@ -2462,7 +2452,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "min_p",
         "output:text",
         "presence_penalty",
@@ -2476,7 +2465,6 @@
         "text",
         "tool_use",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "intelligence_rank": null,
@@ -3347,10 +3335,10 @@
         "openai/gpt-oss-120b",
         "openai:gpt-oss-120b"
       ],
-      "blended_price_usd_per_1m_tokens": 0.26,
+      "blended_price_usd_per_1m_tokens": 0.1,
       "context_window": 131072,
-      "cost_per_input_token_usd": 1.5e-07,
-      "cost_per_output_token_usd": 6e-07,
+      "cost_per_input_token_usd": 5e-08,
+      "cost_per_output_token_usd": 2.5e-07,
       "features": [
         "frequency_penalty",
         "include_reasoning",
@@ -3429,10 +3417,10 @@
         "openai/gpt-oss-20b",
         "openai:gpt-oss-20b"
       ],
-      "blended_price_usd_per_1m_tokens": 0.04,
+      "blended_price_usd_per_1m_tokens": 0.06,
       "context_window": 131072,
-      "cost_per_input_token_usd": 1.8e-08,
-      "cost_per_output_token_usd": 9e-08,
+      "cost_per_input_token_usd": 3e-08,
+      "cost_per_output_token_usd": 1.3e-07,
       "features": [
         "frequency_penalty",
         "include_reasoning",
@@ -3504,6 +3492,7 @@
         "temperature",
         "text",
         "tool_use",
+        "top_k",
         "top_p"
       ],
       "intelligence_rank": null,
@@ -3760,7 +3749,6 @@
       "features": [
         "frequency_penalty",
         "logit_bias",
-        "logprobs",
         "output:text",
         "presence_penalty",
         "repetition_penalty",
@@ -3771,7 +3759,6 @@
         "text",
         "tool_use",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "intelligence_rank": null,
@@ -3848,13 +3835,15 @@
         "qwen: qwen3 coder 30b a3b instruct",
         "qwen:qwen3-coder-30b-a3b-instruct"
       ],
-      "blended_price_usd_per_1m_tokens": 0.26,
+      "blended_price_usd_per_1m_tokens": 0.12,
       "context_window": 262144,
-      "cost_per_input_token_usd": 1.5e-07,
-      "cost_per_output_token_usd": 6e-07,
+      "cost_per_input_token_usd": 7e-08,
+      "cost_per_output_token_usd": 2.8e-07,
       "features": [
+        "frequency_penalty",
         "output:text",
         "stop",
+        "structured_output",
         "temperature",
         "text",
         "tool_use",
@@ -3954,9 +3943,9 @@
         "qwen: qwen3 next 80b a3b instruct",
         "qwen:qwen3-next-80b-a3b-instruct"
       ],
-      "blended_price_usd_per_1m_tokens": 0.34,
+      "blended_price_usd_per_1m_tokens": 0.35,
       "context_window": 262144,
-      "cost_per_input_token_usd": 9e-08,
+      "cost_per_input_token_usd": 1e-07,
       "cost_per_output_token_usd": 1.1e-06,
       "features": [
         "frequency_penalty",
@@ -4699,10 +4688,10 @@
         "z-ai:glm-4.7",
         "z.ai: glm 4.7"
       ],
-      "blended_price_usd_per_1m_tokens": 0.74,
+      "blended_price_usd_per_1m_tokens": 1.0,
       "context_window": 204800,
-      "cost_per_input_token_usd": 4e-07,
-      "cost_per_output_token_usd": 1.75e-06,
+      "cost_per_input_token_usd": 6e-07,
+      "cost_per_output_token_usd": 2.2e-06,
       "features": [
         "frequency_penalty",
         "include_reasoning",
@@ -4858,9 +4847,7 @@
       "features": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
-        "min_p",
         "output:text",
         "presence_penalty",
         "reasoning",
